@@ -46,3 +46,18 @@ issue on this repo with your derivation or code. Best approaches get
 featured in the solution post in seven days.
 
 Full problem post: https://twoclockslate.substack.com
+
+
+## Solution
+
+Full solution: https://twoclockslate.substack.com/p/solution-2-the-latency-race-the-fourth
+
+![Solution figure: EV per clock vs cancel latency](figure-solution.png)
+
+![EV by latency table](table-latency.png)
+
+![Vendor step values table](table-vendor-steps.png)
+
+![Vendor package nets table](table-vendor-package.png)
+
+![Vendor upgrade figure](figure-solution-2.png)
